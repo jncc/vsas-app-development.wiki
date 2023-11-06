@@ -1,0 +1,1 @@
+Reference: [VSAS User Stories spreadsheet](https://github.com/jncc/vsas-app-development/files/13266114/VSAS.User.Stories.Updated.xlsx). These have all been converted to issues, but original spreadsheet recorded here for reference.
